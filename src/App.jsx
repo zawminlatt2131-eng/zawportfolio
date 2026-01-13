@@ -183,7 +183,7 @@ function App() {
             </div>
           </div>
           <aside className="hero-photo-wrapper">
-            <img src="/images/me.png" alt="My Photo" className="hero-photo" />
+            <img src="https://vgacuwindrtuzwwibavg.supabase.co/storage/v1/object/public/project-photos/Me/me.png" alt="My Photo" className="hero-photo" />
           </aside>
 
 
