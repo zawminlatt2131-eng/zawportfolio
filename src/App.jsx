@@ -14,7 +14,7 @@ const experience = [
       "Compute geodetic measurements and interpret survey data to confirm positions, shapes, and elevations of topographic and structural features.",
       "Monitor and record settlement marker readings when required to track ground and structural movement.",
       "Set out survey points, gridlines, and levels on site to guide construction works and ensure correct positioning.",
-      "Prepare, update, and submit pre-construction and post-construction survey drawings and documentation."
+
     ],
   },
 
